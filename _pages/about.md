@@ -9,7 +9,7 @@ redirect_from:
 
 Hi & Welcome!
 ======
-I am now a PhD student at **School of Computer Science and Technology, Harbin Insitute of Technology, Shenzhen (HITSZ)**, supervised by [Prof. Yong Xu](https://homepage.hit.edu.cn/xuyong) (Changjiang Distinguished Professor).
+I am now a Ph.D. Student at **School of Computer Science and Technology, Harbin Insitute of Technology, Shenzhen (HITSZ)**, supervised by [Prof. Yong Xu](https://homepage.hit.edu.cn/xuyong) (Changjiang Distinguished Professor).
 
 Before joining HITSZ, I worked as a Researcher & Algorithm Developer at **SINOMACH Sensing Technology Co., Ltd under Shenyang Academy of Instrumentation and Science Co., Ltd** from 2025 to 2027. 
 
